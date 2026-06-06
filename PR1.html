@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Задание 1.4</title>
+</head>
+<body>
+
+<script>
+
+class ReverseName {
+
+    constructor(name){
+        this.name = name;
+    }
+
+    reverse(){
+        let result =
+            this.name.split("").reverse().join("");
+
+        document.write(
+            "Перевернутое имя: " + result
+        );
+    }
+}
+
+let person = new ReverseName("Мася");
+person.reverse();
+
+</script>
+
+</body>
+</html>
